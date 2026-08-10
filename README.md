@@ -115,3 +115,17 @@ if (!searchResponse.ok) {
 - Node.js
 - Pipedrive REST API
 - dotenv
+
+## Expected Behaviour
+
+1. The application searches Pipedrive for a person using the mapped `name` field.
+2. If a matching person is found, the existing record is updated.
+<img width="1440" height="900" alt="Screenshot 2026-08-10 at 10 16 14 PM" src="https://github.com/user-attachments/assets/98a4c303-48bc-4902-90bd-63a182586ac1" />
+
+
+3. If no matching person is found, a new person is created.
+
+<img width="1440" height="900" alt="Screenshot 2026-08-10 at 10 18 53 PM" src="https://github.com/user-attachments/assets/65211416-f8fb-4497-bb2f-4df7e226c496" />
+
+
+4. The synchronized Pipedrive person is returned and logged to the console.
